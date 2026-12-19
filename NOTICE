@@ -1,0 +1,17 @@
+KubeJS Powah Extended
+=====================
+
+This is an unofficial fork of KubeJS Powah (https://github.com/BobVarioa/kjspowah).
+
+Upstream commit: 92edd3978cd0f68cba1b3a4043df9f7b07a883cd
+Original author: BobVarioa
+Original license: MIT (Copyright (c) 2023 BobVarioa)
+
+Modifications in this fork:
+- Additional remove APIs for PowahAPI coolant/heat-source/magmatic-fluid maps
+- Event handler aliases: coolants, heatSource, magmaticFluid
+- Explicit-size addSolid overload
+
+This fork does not copy KubeJS Powah Reborn source code.
+
+Licensed under the MIT License; see LICENSE.
